@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-25",
   "site": {
     "title": "树屋",
     "englishName": "Tree Book House",
@@ -14,6 +14,66 @@
     }
   ],
   "photos": [
+    {
+      "id": "20261225-094614-lq41",
+      "group": "group-16dhjqu",
+      "title": "黄昏钟声里的小憩",
+      "note": "古老的废墟在夕阳下披上柔光，少女卸下片刻的疲惫，闭眼感受微风。破碎的铜钟、安静的白鸽，一同守护这独属于黄昏的安宁时光。",
+      "date": "2026-12-25",
+      "original": {
+        "width": 3840,
+        "height": 2160
+      },
+      "preview": {
+        "src": "media/group-16dhjqu/20261225-094614-lq41/preview.jpg",
+        "width": 1280,
+        "height": 720,
+        "bytes": 149431,
+        "ext": "jpg"
+      },
+      "thumb": {
+        "src": "media/group-16dhjqu/20261225-094614-lq41/thumb.jpg",
+        "width": 640,
+        "height": 360,
+        "bytes": 44047,
+        "ext": "jpg"
+      },
+      "variants": {
+        "large": {
+          "src": "media/group-16dhjqu/20261225-094614-lq41/large.jpg",
+          "width": 3840,
+          "height": 2160,
+          "bytes": 3691443,
+          "ext": "jpg"
+        },
+        "web": {
+          "src": "media/group-16dhjqu/20261225-094614-lq41/web.jpg",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 1463940,
+          "ext": "jpg"
+        }
+      },
+      "video": {
+        "src": "media/group-16dhjqu/20261225-094614-lq41/wallpaper.mp4",
+        "poster": "media/group-16dhjqu/20261225-094614-lq41/web.jpg",
+        "type": "video/mp4",
+        "ext": "mp4",
+        "seconds": 8.4,
+        "bytes": 18337351,
+        "width": 3840,
+        "height": 2160,
+        "preview": {
+          "src": "media/group-16dhjqu/20261225-094614-lq41/video-preview.webm",
+          "width": 1280,
+          "height": 720,
+          "seconds": 8.4,
+          "bytes": 2390903,
+          "type": "video/webm",
+          "ext": "webm"
+        }
+      }
+    },
     {
       "id": "20261127-103752-it56",
       "group": "group-16dhjqu",
